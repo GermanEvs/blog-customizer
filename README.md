@@ -7,7 +7,7 @@
 Для запуска Storybook выполните:
 
 ```
-npm run storybook
+npm run storybok
 ```
 
 Для запуска линтера для стилей выполните:
